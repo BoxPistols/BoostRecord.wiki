@@ -78,7 +78,7 @@ linesHighlighted: []
 - `key` と `storage` はファイルに書かれない。読み込み時に **ファイル名**（`<key>.cson`）と
   **親ストレージ**から復元される（`resolveStorageNotes.js` が `data.key = basename(file,'.cson')`、
   `data.storage = storage.key` を注入）。生の `.cson` を開いてもkeyが無いのはこのため。
-- SNIPPET_NOTE の場合は `content`/`linesHighlighted` の代わりに
+- SNIPPET_NOTEの場合は `content`/`linesHighlighted` の代わりに
   `description` と `snippets[]`（各 `{ name, mode, content, linesHighlighted }`）を持つ。
 - キー生成: ノートは `keygen(true)` = **uuid v4**、ストレージは `keygen()` = 10バイトhex。
 
